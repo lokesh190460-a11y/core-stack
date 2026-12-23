@@ -17,7 +17,7 @@
   "eks_addon_removed": true,
   "install_headlamp": false,
   "install_arc": false,
-  "install_eck": true,
+  "install_eck": false,
   "install_example_app": true,
   "example_app_push": "file",
   "example_app_registry": "gom-registry:5000"
